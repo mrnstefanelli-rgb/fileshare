@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <title>Upload de Planilha</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <style>
+    body { font-family: Arial, Helvetica, sans-serif; max-width: 800px; margin: 2rem auto; padding: 0 1rem; }
+    input[type=file] { display:block; margin-bottom:1rem; }
+    .file-card { border:1px solid #ddd; padding: 0.6rem; margin-bottom:0.6rem; border-radius:6px; }
+    .muted { color: #666; font-size:0.9rem; }
+  </style>
+</head>
+<body>
+  <h1>Compartilhar Planilha Excel</h1>
+
+  <form id="uploadForm">
+    <label>Selecione um arquivo (.xlsx, .xls, .csv):</label>
+    <input id="fileInput" name="file" type="file" accept=".xlsx,.xls,.csv" required />
+    <button type="submit">Enviar</button>
+    <p id="feedback" class="muted"></p>
+  </form>
+
+  <h2>Arquivos</h2>
+  <div id="filesList">Carregando…</div>
+
+  <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
+
